@@ -1,0 +1,31 @@
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	min-width: 100%;
+	min-height: 100%;
+	margin: 0;
+}
+
+body {
+	min-height: 100vh;
+	min-height: 100svh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	background: #1f1f1f;
+}
+
+img {
+	display: block;
+	width: auto;
+	height: auto;
+	max-width: min(86vw, 380px);
+	max-height: 82vh;
+	max-height: 82svh;
+	object-fit: contain;
+	filter: drop-shadow(0 14px 30px rgb(0 0 0 / 45%));
+}
